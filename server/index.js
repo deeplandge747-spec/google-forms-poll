@@ -128,4 +128,9 @@ app.get("/api/forms/:id/analytics", (req,res)=>{
   res.json(result);
 });
 
+app.get("/", (req, res) => {
+  res.send("✅ Server is alive! Use /api/forms or /api/polls");
+});
+
+
 app.listen(PORT, ()=> console.log(`Server running at http://localhost:${PORT}`));
